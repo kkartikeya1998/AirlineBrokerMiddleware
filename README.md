@@ -108,8 +108,6 @@ Booking confirmation ensures:
 - Firebase CLI
 - Google Cloud SDK (optional for local emulation)
 
----
-
 ### 2. Start Emulators
 ```bash
 firebase emulators:start --project demo-distributed-systems-kul
